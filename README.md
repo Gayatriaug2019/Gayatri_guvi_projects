@@ -1,4 +1,5 @@
-# Gayatri_guvi_projects
+# Gayatri_guvi_project_1
+# Mini project 1 (google colab)
 
 # 📊 Comprehensive ETL Workflow with Python
 
