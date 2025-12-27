@@ -49,6 +49,9 @@ etl_project/
 └── README.md # Project documentation
 
 ## 🛠️ ETL Workflow
+
+Data Source link = https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-PY0221EN-SkillsNetwork/labs/module%206/Lab%20-%20Extract%20Transform%20Load/data/source.zip
+
 1️⃣ Extraction Phase
 CSV files are read using pandas
 JSON files are loaded and normalized
